@@ -75,7 +75,7 @@ See [OKF Compatibility](docs/okf-compatibility.md) for details.
 Click "Use this template" on GitHub, or clone the repository:
 
 ```bash
-git clone https://github.com/WanGu/ai-knowledge-base.git my-knowledge-base
+git clone https://github.com/clarksprite/ai-knowledge-base.git my-knowledge-base
 cd my-knowledge-base
 ```
 
