@@ -106,11 +106,12 @@ Short version:
 
 Follow the [Knowledge Retrieval Specification](docs/知识库检索规范.md) (Chinese).
 
-The four-step retrieval workflow:
+The five-step retrieval workflow:
 1. Read root `index.md` → match domain
 2. Read domain `index.md` → locate document + anchor
 3. Read relevant sections of the document
 4. Read `concept-graph.md` → discover related concepts
+5. **Adoption judgment** — deduplicate, prioritize, decide what actually goes into the answer
 
 ---
 
